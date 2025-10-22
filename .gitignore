@@ -1,0 +1,25 @@
+# Foldere de build / compilare
+x64/
+Debug/
+Release/
+bin/
+obj/
+
+# Fișiere generate automat de Visual Studio
+*.vcxproj.user
+*.vspscc
+*.vssscc
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Fișiere temporare
+*.log
+*.tlog
+*.cache
+*.db
+*.opendb
+
+# Alte foldere Visual Studio
+.vs/
